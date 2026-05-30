@@ -90,7 +90,7 @@ export default function Navbar({ theme, toggleTheme }) {
               </div>
               <div className="flex flex-col">
                 <span className="font-mono font-bold text-lg leading-tight tracking-tight text-slate-800 dark:text-slate-100">
-                  akshay<span className="text-pyblue">.py</span>
+                  akshay<span className="text-pyblue">.ks</span>
                 </span>
                 <span className="text-xs text-slate-500 dark:text-slate-400 font-medium">Full Stack Dev</span>
               </div>
